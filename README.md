@@ -49,9 +49,7 @@ AWS Cloud & DevOps Engineer passionate about building scalable, secure, and auto
     
     Improving cloud security and monitoring solutions
 
-**🤝 Connect With Me**
-      
-    LinkedIn: https://www.linkedin.com/in/meron-gebrehiwot-4293a719a/
+
     
   
 
